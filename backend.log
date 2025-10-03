@@ -1,0 +1,16 @@
+2025-10-03 16:38:10,318 INFO django.utils.autoreload Watching for file changes with StatReloader
+2025-10-03 16:38:28,784 INFO django.utils.autoreload C:\Users\user\management_system\backend\members\admin.py changed, reloading.
+2025-10-03 16:38:30,355 INFO django.utils.autoreload Watching for file changes with StatReloader
+2025-10-03 16:39:40,805 INFO django.utils.autoreload C:\Users\user\management_system\backend\backend\urls.py changed, reloading.
+2025-10-03 16:39:42,476 INFO django.utils.autoreload Watching for file changes with StatReloader
+2025-10-03 16:40:09,668 INFO django.utils.autoreload Watching for file changes with StatReloader
+2025-10-03 16:40:23,792 WARNING django.request Not Found: /
+2025-10-03 16:40:32,574 WARNING django.request Unauthorized: /api/
+2025-10-03 16:40:55,361 WARNING django.request Method Not Allowed: /api/register/register/
+2025-10-03 16:41:07,213 WARNING django.request Method Not Allowed: /api/register/register/
+2025-10-03 16:42:16,980 INFO members.views New user registered
+2025-10-03 16:43:31,789 WARNING django.request Method Not Allowed: /api/token/
+2025-10-03 16:43:35,184 WARNING django.request Unauthorized: /api/token/
+2025-10-03 16:44:25,382 WARNING django.request Method Not Allowed: /api/register/register/
+2025-10-03 16:45:18,830 WARNING django.request Bad Request: /api/register/register/
+2025-10-03 16:45:24,762 INFO members.views New user registered
